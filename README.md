@@ -9,7 +9,7 @@ El servicio se suspende cuando no recibe visitas, así que la primera respuesta 
 
 ## Tecnologías
 
-Python, Django, Django REST Framework, django-cors-headers, SQLite y Gunicorn.
+Python, Django, Django REST Framework, django-cors-headers, WhiteNoise, SQLite y Gunicorn.
 
 ## Endpoints
 
